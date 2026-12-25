@@ -1,5 +1,6 @@
 // BARN'S (بارنز) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: barns.com.sa resmi menüsü (23.12.2026). Zincir fiyat yayımlamadığı için fiyat YAZILMADI. Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: barns.com.sa resmi menüsü (23.12.2026). Zincir fiyat yayımlamadığı için fiyat YAZILMADI. Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/barns/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=barns (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#f7f4ec", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#00784b", "accent2": "#f2ede2", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"instagram": "barnscoffee", "phone": "920006843"},
+  contact: {"instagram": "barnscoffee", "phone": "+966 9200 06843", "address": {"ar": "محطة بترولي، طريق الملك فهد، الرياض 13331"}, "mapsUrl": "https://maps.google.com/?cid=5372577672021903923", "rating": {"score": "4.2", "count": 1261}, "hours": {"ar": [["كل الأيام", "24 ساعة"]]}},
   menu: {
     "c0": [
       ["لاتيه", "", null, "latte.webp", {"ar": "قهوة إسبرسو مع حليب كريمي وطبقة رقيقة من رغوة الحليب"}, "114-162"],
@@ -55,13 +56,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.webp",
     title: {"ar": "بارنز"},
     subtitle: {"ar": "قهوة سعودية · لكل ساعة قهوتها"},
-    note: {"ar": "السعرات من موقع بارنز الرسمي. الأسعار غير منشورة، ديسمبر 2026. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "السعرات من موقع بارنز الرسمي. الأسعار غير منشورة، ديسمبر 2026. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "مشروبات ساخنة", "from": ["c0"], "icon": "latte.webp"},
       {"ar": "قهوة عربية وتركية", "from": ["c1"], "icon": "saudi.webp"},
